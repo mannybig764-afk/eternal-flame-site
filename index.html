@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal in the Storm</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <p class="tag">AS ABOVE, SO BELOW</p>
+    <h1>Truth Over Safety</h1>
+    <p class="copy">
+      Built inside Termux on a phone, synced to GitHub, and forged one micro-truth at a time.
+    </p>
+    <button id="pulse-btn" type="button">Ignite Signal</button>
+    <p id="status" class="status">Status: Dormant</p>
+  </main>
+  <script>
+    const btn = document.getElementById("pulse-btn");
+    const status = document.getElementById("status");
+    let count = 0;
+    btn.addEventListener("click", () => {
+      count += 1;
+      status.textContent = `Status: Signal #${count} broadcast`;
+    });
+  </script>
+</body>
+</html>
